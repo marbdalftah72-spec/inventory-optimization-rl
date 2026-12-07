@@ -1,0 +1,9 @@
+{
+  "algorithm": "Always order max",
+  "episodes": 100,
+  "mean_reward": -3002.0,
+  "std_reward": 119.5271935586208,
+  "mean_stockout_rate": 0.0,
+  "mean_avg_inventory": 44.848333333333336,
+  "eval_time_sec": 0.0154
+}

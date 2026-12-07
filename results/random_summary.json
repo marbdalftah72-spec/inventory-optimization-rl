@@ -1,0 +1,9 @@
+{
+  "algorithm": "random",
+  "episodes": 100,
+  "mean_reward": -1068.205,
+  "std_reward": 294.5061552412784,
+  "mean_stockout_rate": 0.0,
+  "mean_avg_inventory": 41.89533333333333,
+  "eval_time_sec": 0.0191
+}

@@ -1,0 +1,9 @@
+{
+  "algorithm": "DQN",
+  "episodes": 100,
+  "mean_reward": 619.4,
+  "std_reward": 58.513673615660124,
+  "mean_stockout_rate": 0.010136927886927887,
+  "mean_avg_inventory": 6.055,
+  "eval_time_sec": 0.0393
+}

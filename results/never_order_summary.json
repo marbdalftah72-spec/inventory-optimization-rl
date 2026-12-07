@@ -1,0 +1,9 @@
+{
+  "algorithm": "Never order",
+  "episodes": 100,
+  "mean_reward": -862.24,
+  "std_reward": 93.78583261879163,
+  "mean_stockout_rate": 0.854910582010582,
+  "mean_avg_inventory": 1.056,
+  "eval_time_sec": 0.0128
+}

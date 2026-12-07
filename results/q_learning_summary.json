@@ -1,0 +1,9 @@
+{
+  "algorithm": "Q-learning",
+  "episodes": 100,
+  "mean_reward": 631.4,
+  "std_reward": 62.061985143886595,
+  "mean_stockout_rate": 0.004812151274651275,
+  "mean_avg_inventory": 6.323333333333333,
+  "eval_time_sec": 0.0179
+}

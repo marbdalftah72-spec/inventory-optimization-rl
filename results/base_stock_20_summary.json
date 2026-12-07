@@ -1,0 +1,9 @@
+{
+  "algorithm": "Base stock 20",
+  "episodes": 100,
+  "mean_reward": 433.355,
+  "std_reward": 63.113758206907626,
+  "mean_stockout_rate": 0.0,
+  "mean_avg_inventory": 16.941333333333333,
+  "eval_time_sec": 0.0163
+}

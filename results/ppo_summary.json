@@ -1,0 +1,9 @@
+{
+  "algorithm": "PPO",
+  "episodes": 100,
+  "mean_reward": 587.06,
+  "std_reward": 65.67443490430657,
+  "mean_stockout_rate": 0.013226856476856477,
+  "mean_avg_inventory": 7.582666666666666,
+  "eval_time_sec": 0.0412
+}
