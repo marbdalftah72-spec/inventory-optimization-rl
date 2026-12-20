@@ -15,6 +15,12 @@ by `python3 compare.py`.
 
 ---
 
+## Contents
+
+- [The problem](#the-problem) · [Algorithms](#algorithms) · [Results](#results) · [Quickstart](#quickstart) · [Using the environment](#using-the-environment) · [Tests](#tests) · [Repository layout](#repository-layout)
+
+> **Headline result:** tabular **Q-learning (631.4 mean reward)** beats the best hand-tuned base-stock heuristic (623.9) over 100 seeded evaluation episodes — with DQN within 2% and PPO within 7% of it, all written from scratch in NumPy. See [Results](#results) for the full table and why the tabular agent winning is the honest outcome here.
+
 ## The problem
 
 Every day the warehouse decides how many units to order. Demand is Poisson with mean 5
@@ -156,6 +162,18 @@ inventory-optimization-rl/
 ├── results/               # trained weights, curves, comparison.md, PNG figures
 └── PROGRESS.md            # short handoff note
 ```
+
+## Limitations & extensions
+
+- Single-echelon, single-product, zero lead time and lost sales: a deliberately small MDP (51 states) chosen so the tabular optimum is computable and the function-approximation agents can be judged against it.
+- Demand is stationary Poisson; non-stationary/seasonal demand, lead times, perishability or multi-product substitution would need a larger state space — exactly where DQN/PPO would be expected to overtake the table.
+- Numbers above are from the seeded runs in this repository (`python3 compare.py` regenerates them); they are not claimed for other cost parameters.
+
+## Related work
+
+- [Advanced-Machine-Learning-Suite](https://github.com/marbdalftah72-spec/Advanced-Machine-Learning-Suite) — Q-learning and DQN on FrozenLake plus a churn benchmark
+- [Neural-Network](https://github.com/marbdalftah72-spec/Neural-Network) — crack-classification architecture benchmark
+- [portfolio](https://github.com/marbdalftah72-spec/portfolio) — full project showcase
 
 ## References
 
