@@ -1,0 +1,11 @@
+{
+    "algorithm": "dp_optimal",
+    "n_eval_episodes": 500,
+    "mean_reward": 10411.377,
+    "reward_std": 190.4404089761414,
+    "mean_lost_demand_rate": 0.021789549455882587,
+    "stockout_frequency": 0.15547999999999998,
+    "average_inventory": 7.1045,
+    "training_time_sec": 0.0,
+    "evaluation_time_sec": 0.4574167728424072
+}

@@ -1,0 +1,11 @@
+{
+    "algorithm": "q_learning_seed2",
+    "n_eval_episodes": 500,
+    "mean_reward": 10244.351,
+    "reward_std": 158.3822758360291,
+    "mean_lost_demand_rate": 0.038404519824316814,
+    "stockout_frequency": 0.2695,
+    "average_inventory": 4.164680000000001,
+    "training_time_sec": 2.8479995727539062,
+    "evaluation_time_sec": 0.46817493438720703
+}

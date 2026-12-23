@@ -1,0 +1,11 @@
+{
+    "algorithm": "reorder_baseline",
+    "n_eval_episodes": 500,
+    "mean_reward": 10193.363,
+    "reward_std": 326.0340652922636,
+    "mean_lost_demand_rate": 0.01019201508611955,
+    "stockout_frequency": 0.07242,
+    "average_inventory": 15.491200000000001,
+    "training_time_sec": 0.0,
+    "evaluation_time_sec": 0.3545417785644531
+}
