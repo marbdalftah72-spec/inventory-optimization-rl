@@ -1,29 +1,20 @@
-# Notebook Guide — Inventory Management with Reinforcement Learning
+# Inventory RL Notebook Guide
 
-`notebooks/Inventory_RL.ipynb` is the shared experimentation notebook behind this repository.
-It complements the runnable modules at the repository root (`inventory_env.py`, `config.py`,
-`train_qlearning.py`, `train_dqn.py`, `train_ppo.py`, `evaluate.py`, `compare.py`).
+`notebooks/Inventory_RL.ipynb` is the shared experimentation notebook behind this repository, preserved as authored.
 
-## What the notebook contains
-- Shared configuration: seeds, budget, discount factor, observation/reward scaling.
-- The inventory-management environment plus a training-only scaling wrapper.
-- Evaluation utilities, baseline policies, and an exact dynamic-programming reference.
-- Environment validation and multi-seed comparison utilities.
-- Sections for tabular Q-Learning, DQN, and PPO, followed by a comparison section.
+## What it contains
 
-## Evaluation protocol
-- Evaluation uses 500 episodes with identical evaluation seeds for every algorithm.
-- Training uses a separate seed range, so training never sees the evaluation demand sequences.
+- Shared project configuration (seeds, discount factor, budget, scaling) kept identical across algorithms for a fair comparison.
+- A Gymnasium inventory-management environment: observation is the current inventory level, actions select an order quantity.
+- A training-only scaling wrapper for observations and rewards.
+- Environment validation and one shared evaluation function (mean reward, lost-demand rate, stockout frequency, average inventory).
+- Reference policies: random, reorder-point baseline, and an exact dynamic-programming optimum computed by value iteration over the 101-state space.
+- Sections for tabular Q-Learning, DQN, and PPO, plus a grouped multi-seed comparison.
 
-## Run
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/Inventory_RL.ipynb
-```
-Run sections 1-8 first (setup, baselines, DP reference), then the algorithm sections,
-then the comparison section.
+## Recorded reference results in the notebook
 
-## Verify
-```bash
-python -m pytest tests/ -q
-```
+Evaluated over 500 episodes in the notebook's own runs: reorder baseline mean reward 10193.363, exact DP reference 10411.377, and tabular Q-Learning averaged 10295.1083 across training seeds. These are the notebook's recorded outputs, not new claims.
+
+## Relationship to this repository
+
+The modular scripts in the repository root (`inventory_env.py`, `train_qlearning.py`, `train_dqn.py`, `train_ppo.py`, `evaluate.py`, `compare.py`) are the maintained implementation; the notebook documents the shared experimental setup and reference results.
