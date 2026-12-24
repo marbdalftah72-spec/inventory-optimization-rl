@@ -209,5 +209,4 @@ MIT.
 
 ## More projects
 
-- [arabic-ai-support-platform](https://github.com/marbdalftah72-spec/arabic-ai-support-platform) — Arabic customer-support platform in Python: TF-IDF retrieval, cited answers and human escalation.
 - [ele261-workbench](https://github.com/marbdalftah72-spec/ele261-workbench) — industrial defect-detection workbench: image processing, dataset protocol, preprocessing and unified evaluation ([live site](https://marbdalftah72-spec.github.io/ele261-workbench/)).
