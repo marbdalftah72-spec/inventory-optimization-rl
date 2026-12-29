@@ -1,5 +1,6 @@
 # 📦 Warehouse Inventory Management with Reinforcement Learning
 
+[![CI](https://github.com/marbdalftah72-spec/inventory-optimization-rl/actions/workflows/ci.yml/badge.svg)](https://github.com/marbdalftah72-spec/inventory-optimization-rl/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Gymnasium](https://img.shields.io/badge/API-Gymnasium-teal.svg)](https://gymnasium.farama.org/)
 [![No DL framework](https://img.shields.io/badge/DQN%20%26%20PPO-hand--written%20NumPy-orange.svg)](#algorithms)
